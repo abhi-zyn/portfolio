@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050505" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Abhinav T S — full-stack developer, founder of ZenvX and co-founder of Brahmand Educational. Building products from idea to launch in Kerala, India."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ABHINAV T S | Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="Full-stack developer, founder of ZenvX and co-founder of Brahmand Educational. Building products from idea to launch."
+    />
+    <meta property="og:image" content="assets/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ABHINAV T S | Full-Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Full-stack developer, founder of ZenvX and co-founder of Brahmand Educational. Building products from idea to launch."
+    />
+    <meta name="twitter:image" content="assets/og.jpg" />
+    <title>ABHINAV T S | Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff4337' d='M12 0c.7 6.3 5.7 11.3 12 12-6.3.7-11.3 5.7-12 12-.7-6.3-5.7-11.3-12-12C6.3 11.3 11.3 6.3 12 0Z'/%3E%3C/svg%3E"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "ABHINAV T S",
+        "email": "abhi@zenvx.in",
+        "url": "https://zenvx.in",
+        "sameAs": [
+          "https://github.com/abhi-zyn",
+          "https://github.com/cursed-goblin",
+          "https://www.linkedin.com/in/abhinav-ts-6235ab301"
+        ],
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "College of Engineering Chengannur"
+        }
+      }
+    </script>
+    <noscript>
+      <style>
+        .preloader {
+          display: none !important;
+        }
+        body {
+          overflow: auto !important;
+        }
+      </style>
+    </noscript>
+  </head>
+  <body class="is-loading">
+    <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="Loading portfolio">
+      <div class="preloader__counter" aria-hidden="true">
+        <span id="preloader-count">0</span><span class="preloader__percent">%</span>
+      </div>
+      <div class="preloader__track" aria-hidden="true">
+        <span class="preloader__progress" id="preloader-progress"></span>
+      </div>
+    </div>
+
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+    <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" id="cursor-ring" aria-hidden="true">
+      <span class="cursor-ring__visual">
+        <svg viewBox="0 0 80 80">
+          <circle cx="40" cy="40" r="39.5"></circle>
+        </svg>
+        <span class="cursor-ring__label" id="cursor-label">VIEW</span>
+      </span>
+    </div>
+
+    <header class="topbar" id="topbar">
+      <a class="topbar__identity" href="#hero" aria-label="Abhinav T S home">
+        <span class="topbar__title">FULL-STACK DEVELOPER</span>
+        <span class="topbar__subtitle">CO-FOUNDER</span>
+      </a>
+      <nav class="topbar__nav" aria-label="Primary navigation">
+        <a class="topbar__nav-link" href="#projects">Work</a>
+        <a class="topbar__nav-link" href="#ventures">Ventures</a>
+        <a class="topbar__nav-link" href="#skills-process">About</a>
+        <a class="topbar__nav-link" href="#contact">Contact</a>
+      </nav>
+      <p class="topbar__availability" data-magnet>
+        <span class="sparkle" aria-hidden="true">✦</span>
+        <span>OPEN TO FREELANCE &amp; INTERNSHIPS</span>
+      </p>
+    </header>
+
+    <main>
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <canvas class="dot-grid" id="dot-grid" aria-hidden="true"></canvas>
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="shape-field shape-field--hero" aria-hidden="true">
+          <span class="shape-item" data-depth="0.25"><span class="shape shape--spark">✦</span></span>
+          <span class="shape-item" data-depth="0.45"><span class="shape shape--ring"></span></span>
+          <span class="shape-item" data-depth="0.7"><span class="shape shape--cross">+</span></span>
+          <span class="shape-item" data-depth="0.35"><span class="shape shape--line"></span></span>
+          <span class="shape-item" data-depth="0.85"><span class="shape shape--dot"></span></span>
+          <span class="shape-item" data-depth="0.55"><span class="shape shape--ring shape--ring-lg"></span></span>
+          <span class="shape-item" data-depth="1"><span class="shape shape--spark shape--spark-sm">✦</span></span>
+          <span class="shape-item" data-depth="0.65"><span class="shape shape--cross shape--cross-sm">+</span></span>
+          <span class="shape-item" data-depth="0.8"><span class="shape shape--line shape--line-thin"></span></span>
+        </div>
+
+        <h1 class="hero__word" id="hero-title" aria-label="Portfolio">
+          <span aria-hidden="true">P</span><span aria-hidden="true">O</span><span aria-hidden="true">R</span
+          ><span aria-hidden="true">T</span><span aria-hidden="true">F</span><span aria-hidden="true">O</span
+          ><span aria-hidden="true">L</span><span aria-hidden="true">I</span><span aria-hidden="true">O</span>
+        </h1>
+
+        <div class="portrait-layer" aria-hidden="true">
+          <img
+            class="portrait-art portrait-photo"
+            src="./portrait.webp"
+            alt=""
+            width="1122"
+            height="1402"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </div>
+
+        <div class="hero__copy">
+          <p class="hero__hello">Hello, I&apos;m</p>
+          <p class="hero__name" aria-label="Abhinav T S">
+            <span class="hero__name-line"><span>ABHINAV</span></span>
+            <span class="hero__name-line"><span>T S</span></span>
+          </p>
+          <p class="hero__role">FULL-STACK DEVELOPER &amp; CO-FOUNDER</p>
+          <p class="hero__bio">
+            B.Tech CSE (AI &amp; ML) student at College of Engineering Chengannur.
+            Full-stack developer, founder of ZenvX and co-founder of Brahmand Educational.
+          </p>
+          <div class="hero__status-group">
+            <p class="hero__worldwide">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3 12h18M12 3c2.2 2.47 3.3 5.47 3.3 9S14.2 18.53 12 21c-2.2-2.47-3.3-5.47-3.3-9S9.8 5.47 12 3Z" />
+              </svg>
+              <span>OPEN TO FREELANCE &amp; INTERNSHIPS</span>
+            </p>
+            <p class="hero__location">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              <span>KERALA, INDIA</span>
+            </p>
+          </div>
+          <div class="hero__actions">
+            <a class="hero__resume" href="assets/ABHINAV-resume.pdf" target="_blank" rel="noopener" aria-label="Download resume PDF" data-magnet>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>DOWNLOAD RESUME</span>
+            </a>
+          </div>
+        </div>
+
+        <p class="hero__statement">
+          <span class="hero__statement-mark" aria-hidden="true">✦</span>
+          <span>Building products, from idea to launch.</span>
+        </p>
+
+        <aside class="hero__stats" aria-label="Key highlights">
+          <div class="stat">
+            <p class="stat__value"><span data-stat-value="2">2</span></p>
+            <p class="stat__label">CO-FOUNDED VENTURES</p>
+          </div>
+          <div class="stat">
+            <p class="stat__value"><span data-stat-value="[TODO: number]">[TODO: number]</span></p>
+            <p class="stat__label">PUBLIC REPOS</p>
+          </div>
+          <div class="stat">
+            <p class="stat__value"><span>CSE</span></p>
+            <p class="stat__label">AI &amp; ML, B.TECH</p>
+          </div>
+        </aside>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"></div>
+      <section class="projects" id="projects" aria-labelledby="projects-title">
+        <header class="projects-head">
+          <h2 class="projects-title" id="projects-title">SELECTED PROJECTS</h2>
+          <span class="projects-rule" aria-hidden="true"></span>
+          <a class="projects-more" href="https://github.com/abhi-zyn" target="_blank" rel="noopener" data-cursor="VIEW ALL" aria-label="View all projects on GitHub">
+            <span>VIEW ALL PROJECTS</span>
+            <span class="projects-more__arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </header>
+
+        <div class="projects-grid">
+          <!-- 01 POPCHATS -->
+          <article class="project-card">
+            <div class="project-card__tilt">
+              <div class="project-card__drift">
+                <button
+                  type="button"
+                  class="project-card__link"
+                  data-cursor="VIEW"
+                  aria-haspopup="dialog"
+                  aria-controls="dialog-popchats"
+                  aria-label="View PopChats, chat web app details"
+                >
+                  <div class="project-screen project-screen--popchats" aria-hidden="true">
+                    <div class="project-screen__page">
+                      <div class="mock mock--popchats">
+                        <div class="mock-hero">
+                          <div class="mock-copy">
+                            <span class="mock-eyebrow">MESSAGING / WEB APP</span>
+                            <p class="mock-display">POPCHATS</p>
+                            <p class="mock-display mock-outline">CONNECT</p>
+                            <span class="mock-caption">SIGN IN &bull; PROFILES &bull; THEMES</span>
+                          </div>
+                          <div class="mock-art mock-art--chat">
+                            <svg viewBox="0 0 240 160" fill="none" aria-hidden="true">
+                              <rect x="24" y="24" width="130" height="38" rx="8" fill="#151518" stroke="#ff4337" stroke-width="1.2" opacity=".9" />
+                              <circle cx="44" cy="43" r="10" fill="#ff4337" opacity=".3" />
+                              <rect x="62" y="37" width="70" height="4" rx="2" fill="#f5f2ef" opacity=".7" />
+                              <rect x="62" y="45" width="45" height="3" rx="1.5" fill="#8e8b91" opacity=".5" />
+                              <rect x="86" y="74" width="130" height="42" rx="8" fill="#2b080e" stroke="#ff4337" stroke-width="1.2" />
+                              <circle cx="196" cy="95" r="10" fill="#ff4337" opacity=".8" />
+                              <rect x="106" y="88" width="72" height="4" rx="2" fill="#f5f2ef" />
+                              <rect x="122" y="96" width="56" height="3" rx="1.5" fill="#ff4337" opacity=".8" />
+                              <rect x="24" y="126" width="192" height="22" rx="6" fill="#0b0b0d" stroke="rgba(255,255,255,0.14)" stroke-width="1" />
+                              <rect x="36" y="134" width="80" height="5" rx="2" fill="#5e5b61" opacity=".5" />
+                              <circle cx="204" cy="137" r="5" fill="#ff4337" />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="mock-nav">
+                      <span class="mock-logo">POPCHATS</span>
+                      <div class="mock-links">
+                        <span>ROOMS</span><span>FRIENDS</span><span>THEMES</span>
+                      </div>
+                      <span class="mock-btn">SIGN IN</span>
+                    </div>
+                  </div>
+
+                  <div class="project-meta">
+                    <span class="project-number">01</span>
+                    <div class="project-info">
+                      <h3 class="project-name">POPCHATS</h3>
+                      <p class="project-type">CHAT WEB APP</p>
+                    </div>
+                    <span class="project-arrow" aria-hidden="true" data-magnet>&rarr;</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 NYVOX -->
+          <article class="project-card">
+            <div class="project-card__tilt">
+              <div class="project-card__drift">
+                <button
+                  type="button"
+                  class="project-card__link"
+                  data-cursor="VIEW"
+                  aria-haspopup="dialog"
+                  aria-controls="dialog-nyvox"
+                  aria-label="View Nyvox, private messenger details"
+                >
+                  <div class="project-screen project-screen--nyvox" aria-hidden="true">
+                    <div class="project-screen__page">
+                      <div class="mock mock--nyvox">
+                        <div class="mock-hero">
+                          <div class="mock-copy">
+                            <span class="mock-eyebrow">X25519 / BIP-39 / FLUTTER</span>
+                            <p class="mock-display">NYVOX</p>
+                            <p class="mock-display mock-outline">PRIVATE</p>
+                            <span class="mock-caption">NO PHONE &bull; NO EMAIL &bull; END-TO-END</span>
+                          </div>
+                          <div class="mock-art mock-art--shield">
+                            <svg viewBox="0 0 240 160" fill="none" aria-hidden="true">
+                              <path d="M120 22 L176 46 V88 C176 122 120 144 120 144 C120 144 64 122 64 88 V46 Z" stroke="#ff4337" stroke-width="1.6" fill="rgba(131, 19, 27, 0.22)" />
+                              <circle cx="120" cy="74" r="14" stroke="#ff4337" stroke-width="1.6" />
+                              <rect x="110" y="84" width="20" height="22" rx="3" fill="#ff4337" />
+                              <circle cx="120" cy="93" r="2.5" fill="#050506" />
+                              <path d="M120 95.5 V101" stroke="#050506" stroke-width="1.5" stroke-linecap="round" />
+                              <path d="M78 50 L120 32 L162 50" stroke="#f5f2ef" stroke-width="1" opacity=".35" />
+                              <circle cx="120" cy="74" r="24" stroke="#ff4337" stroke-width="0.8" opacity=".25" stroke-dasharray="3 3" />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="mock-nav">
+                      <span class="mock-logo">NYVOX</span>
+                      <div class="mock-links">
+                        <span>SECURITY</span><span>KEYPAIR</span><span>ABOUT</span>
+                      </div>
+                      <span class="mock-btn">DOWNLOAD</span>
+                    </div>
+                  </div>
+
+                  <div class="project-meta">
+                    <span class="project-number">02</span>
+                    <div class="project-info">
+                      <h3 class="project-name">NYVOX</h3>
+                      <p class="project-type">PRIVATE MESSENGER</p>
+                    </div>
+                    <span class="project-arrow" aria-hidden="true" data-magnet>&rarr;</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 CUSAT PYQs -->
+          <article class="project-card">
+            <div class="project-card__tilt">
+              <div class="project-card__drift">
+                <button
+                  type="button"
+                  class="project-card__link"
+                  data-cursor="VIEW"
+                  aria-haspopup="dialog"
+                  aria-controls="dialog-cusat"
+                  aria-label="View CUSAT PYQs, question-paper library details"
+                >
+                  <div class="project-screen project-screen--cusat" aria-hidden="true">
+                    <div class="project-screen__page">
+                      <div class="mock mock--cusat">
+                        <div class="mock-hero">
+                          <div class="mock-copy">
+                            <span class="mock-eyebrow">ACADEMIC / PAPERS</span>
+                            <p class="mock-display">CUSAT</p>
+                            <p class="mock-display mock-outline">PYQS</p>
+                            <span class="mock-caption">PREVIOUS YEAR QUESTIONS</span>
+                          </div>
+                          <div class="mock-art mock-art--archive">
+                            <svg viewBox="0 0 240 160" fill="none" aria-hidden="true">
+                              <rect x="52" y="32" width="76" height="98" rx="4" fill="#0f0f12" stroke="#ff4337" stroke-width="1.2" />
+                              <rect x="64" y="44" width="40" height="4" rx="2" fill="#ff4337" opacity=".8" />
+                              <rect x="64" y="56" width="52" height="2.5" rx="1" fill="#f5f2ef" opacity=".5" />
+                              <rect x="64" y="64" width="46" height="2.5" rx="1" fill="#f5f2ef" opacity=".35" />
+                              <rect x="64" y="72" width="50" height="2.5" rx="1" fill="#f5f2ef" opacity=".35" />
+                              <rect x="112" y="46" width="76" height="98" rx="4" fill="#1b080d" stroke="#ff4337" stroke-width="1.4" />
+                              <rect x="124" y="58" width="48" height="4" rx="2" fill="#ff4337" />
+                              <rect x="124" y="70" width="52" height="2.5" rx="1" fill="#f5f2ef" opacity=".7" />
+                              <rect x="124" y="78" width="42" height="2.5" rx="1" fill="#f5f2ef" opacity=".5" />
+                              <rect x="124" y="86" width="48" height="2.5" rx="1" fill="#f5f2ef" opacity=".5" />
+                              <rect x="124" y="104" width="34" height="14" rx="3" fill="#ff4337" />
+                              <path d="M136 111 L141 115 L146 111" stroke="#050506" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="mock-nav">
+                      <span class="mock-logo">CUSAT PYQS</span>
+                      <div class="mock-links">
+                        <span>BRANCHES</span><span>SCHEMES</span><span>YEARS</span>
+                      </div>
+                      <span class="mock-btn">BROWSE</span>
+                    </div>
+                  </div>
+
+                  <div class="project-meta">
+                    <span class="project-number">03</span>
+                    <div class="project-info">
+                      <h3 class="project-name">CUSAT PYQs</h3>
+                      <p class="project-type">QUESTION-PAPER LIBRARY</p>
+                    </div>
+                    <span class="project-arrow" aria-hidden="true" data-magnet>&rarr;</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 ZENVX OS -->
+          <article class="project-card">
+            <div class="project-card__tilt">
+              <div class="project-card__drift">
+                <button
+                  type="button"
+                  class="project-card__link"
+                  data-cursor="VIEW"
+                  aria-haspopup="dialog"
+                  aria-controls="dialog-zenvx"
+                  aria-label="View ZenvX OS, AI-native operating system details"
+                >
+                  <div class="project-screen project-screen--zenvx" aria-hidden="true">
+                    <div class="project-screen__page">
+                      <div class="mock mock--zenvx">
+                        <div class="mock-hero">
+                          <div class="mock-copy">
+                            <span class="mock-eyebrow">DEBIAN 12 / LIVE ISO / RAM AI</span>
+                            <p class="mock-display">ZENVX</p>
+                            <p class="mock-display mock-outline">OS v1.0.0</p>
+                            <span class="mock-caption">HYBRID BIOS/UEFI &bull; SHA256 VERIFIED</span>
+                          </div>
+                          <div class="mock-art mock-art--terminal">
+                            <svg viewBox="0 0 240 160" fill="none" aria-hidden="true">
+                              <rect x="28" y="24" width="184" height="116" rx="6" fill="#08080a" stroke="#ff4337" stroke-width="1.2" />
+                              <rect x="28" y="24" width="184" height="18" rx="6" fill="#170609" />
+                              <circle cx="40" cy="33" r="3.2" fill="#ff4337" />
+                              <circle cx="50" cy="33" r="3.2" fill="#8e8b91" opacity=".5" />
+                              <circle cx="60" cy="33" r="3.2" fill="#8e8b91" opacity=".5" />
+                              <text x="72" y="36" fill="#8e8b91" font-size="7" font-family="monospace">zenvx@live-iso:~</text>
+                              <text x="38" y="58" fill="#ff4337" font-size="9" font-family="monospace">&gt; zenvx-agent --local-only</text>
+                              <text x="38" y="72" fill="#f5f2ef" font-size="8" font-family="monospace" opacity=".8">[+] Loading weights to RAM...</text>
+                              <text x="38" y="85" fill="#f5f2ef" font-size="8" font-family="monospace" opacity=".8">[+] Air-gapped privacy mode: ACTIVE</text>
+                              <text x="38" y="98" fill="#8e8b91" font-size="7.5" font-family="monospace">SHA256: e3b0c44298fc1c149afbf4c8...</text>
+                              <rect x="38" y="108" width="60" height="12" rx="2" fill="rgba(255,67,55,0.2)" stroke="#ff4337" stroke-width="0.8" />
+                              <text x="44" y="117" fill="#ff4337" font-size="7" font-family="monospace">v1.0.0 RELEASE</text>
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="mock-nav">
+                      <span class="mock-logo">ZENVX OS</span>
+                      <div class="mock-links">
+                        <span>DEBIAN 12</span><span>LIVE ISO</span><span>ACTIONS</span>
+                      </div>
+                      <span class="mock-btn">GET v1.0</span>
+                    </div>
+                  </div>
+
+                  <div class="project-meta">
+                    <span class="project-number">04</span>
+                    <div class="project-info">
+                      <h3 class="project-name">ZENVX OS</h3>
+                      <p class="project-type">AI-NATIVE OPERATING SYSTEM</p>
+                    </div>
+                    <span class="project-arrow" aria-hidden="true" data-magnet>&rarr;</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="also-built">
+          <span class="also-built__label">ALSO BUILT</span>
+          <div class="also-built__items">
+            <a class="also-built__link" href="https://studyforge.zenvx.in" target="_blank" rel="noopener">
+              <span class="also-built__title">StudyForge</span>
+              <span class="also-built__desc">Study workspace with planner, notes, PDF reader and an AI tutor (Supabase, Google sign-in).</span>
+              <span class="also-built__arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Detail Dialogs -->
+      <dialog class="project-dialog" id="dialog-popchats" aria-labelledby="dialog-popchats-title">
+        <div class="project-dialog__content">
+          <button class="project-dialog__close" type="button" aria-label="Close dialog" data-close-dialog>&times;</button>
+          <div class="project-dialog__header">
+            <span class="project-dialog__num">PROJECT 01</span>
+            <h3 class="project-dialog__title" id="dialog-popchats-title">POPCHATS</h3>
+            <p class="project-dialog__type">CHAT WEB APP</p>
+          </div>
+          <p class="project-dialog__summary">
+            A chat web app with Google and email sign-in, profiles, friend requests and themes. [TODO: add ONLY features that work today: real-time messaging, voice calls, video calls, random matching.]
+          </p>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">PROBLEM</h4>
+            <p class="project-dialog__text">[TODO: one sentence]</p>
+          </div>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">WHAT I BUILT</h4>
+            <p class="project-dialog__text">[TODO: 2 sentences on what you built and how]</p>
+          </div>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">MY ROLE</h4>
+            <p class="project-dialog__text">[TODO: e.g. Solo developer]</p>
+          </div>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">TECH STACK</h4>
+            <ul class="chips chips--dialog" aria-label="Tech stack">
+              <li class="chip">[TODO]</li>
+            </ul>
+          </div>
+          <div class="project-dialog__links">
+            <a class="project-dialog__link" href="https://popchats.zenvx.in" target="_blank" rel="noopener">
+              <span>LIVE SITE</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </dialog>
+
+      <dialog class="project-dialog" id="dialog-nyvox" aria-labelledby="dialog-nyvox-title">
+        <div class="project-dialog__content">
+          <button class="project-dialog__close" type="button" aria-label="Close dialog" data-close-dialog>&times;</button>
+          <div class="project-dialog__header">
+            <span class="project-dialog__num">PROJECT 02</span>
+            <h3 class="project-dialog__title" id="dialog-nyvox-title">NYVOX</h3>
+            <p class="project-dialog__type">PRIVATE MESSENGER</p>
+          </div>
+          <p class="project-dialog__summary">
+            A private messenger that needs no phone number or email, designed with end-to-end encryption.
+          </p>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">PROBLEM</h4>
+            <p class="project-dialog__text">[TODO: one sentence]</p>
+          </div>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">WHAT I BUILT</h4>
+            <p class="project-dialog__text">
+              A Flutter app on Supabase. Each account is an X25519 keypair generated from a BIP-39 recovery phrase, and the Account ID comes from the public key. Supabase anonymous sign-in is used only as a transport credential, protected by row-level security. Plus a separate download site.
+            </p>
+          </div>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">MY ROLE</h4>
+            <p class="project-dialog__text">[TODO: e.g. Solo developer]</p>
+          </div>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">TECH STACK</h4>
+            <ul class="chips chips--dialog" aria-label="Tech stack">
+              <li class="chip">FLUTTER</li>
+              <li class="chip">SUPABASE</li>
+              <li class="chip">X25519</li>
+              <li class="chip">BIP-39</li>
+              <li class="chip">GITHUB PAGES</li>
+            </ul>
+          </div>
+          <div class="project-dialog__links">
+            <a class="project-dialog__link" href="https://abhi-zyn.github.io/nyvox/" target="_blank" rel="noopener">
+              <span>DOWNLOAD SITE</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="project-dialog__link project-dialog__link--secondary" href="https://github.com/abhi-zyn/nyvox_messenger" target="_blank" rel="noopener">
+              <span>SOURCE REPO</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </dialog>
+
+      <dialog class="project-dialog" id="dialog-cusat" aria-labelledby="dialog-cusat-title">
+        <div class="project-dialog__content">
+          <button class="project-dialog__close" type="button" aria-label="Close dialog" data-close-dialog>&times;</button>
+          <div class="project-dialog__header">
+            <span class="project-dialog__num">PROJECT 03</span>
+            <h3 class="project-dialog__title" id="dialog-cusat-title">CUSAT PYQs</h3>
+            <p class="project-dialog__type">QUESTION-PAPER LIBRARY</p>
+          </div>
+          <p class="project-dialog__summary">
+            [TODO: one sentence: what it offers and for whom]
+          </p>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">PROBLEM</h4>
+            <p class="project-dialog__text">[TODO]</p>
+          </div>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">WHAT I BUILT</h4>
+            <p class="project-dialog__text">[TODO: 2 sentences, including how papers are organized and sourced]</p>
+          </div>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">MY ROLE</h4>
+            <p class="project-dialog__text">[TODO]</p>
+          </div>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">TECH STACK</h4>
+            <ul class="chips chips--dialog" aria-label="Tech stack">
+              <li class="chip">[TODO]</li>
+            </ul>
+          </div>
+          <div class="project-dialog__links">
+            <a class="project-dialog__link" href="https://cusatpyqs.zenvx.in" target="_blank" rel="noopener">
+              <span>LIVE SITE</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </dialog>
+
+      <dialog class="project-dialog" id="dialog-zenvx" aria-labelledby="dialog-zenvx-title">
+        <div class="project-dialog__content">
+          <button class="project-dialog__close" type="button" aria-label="Close dialog" data-close-dialog>&times;</button>
+          <div class="project-dialog__header">
+            <span class="project-dialog__num">PROJECT 04</span>
+            <h3 class="project-dialog__title" id="dialog-zenvx-title">ZENVX OS</h3>
+            <p class="project-dialog__type">AI-NATIVE OPERATING SYSTEM</p>
+          </div>
+          <p class="project-dialog__summary">
+            A privacy-first Debian 12 live ISO that runs a local-only AI agent from RAM.
+          </p>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">WHAT I BUILT</h4>
+            <p class="project-dialog__text">
+              [TODO: my actual part; do not write "I built the OS" unless true]. The repo ships a hybrid BIOS/UEFI image built automatically with GitHub Actions and a published SHA256 checksum. v1.0.0 released.
+            </p>
+          </div>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">MY ROLE</h4>
+            <p class="project-dialog__text">Founder &amp; CTO, ZenvX</p>
+          </div>
+          <div class="project-dialog__section">
+            <h4 class="project-dialog__heading">TECH STACK</h4>
+            <ul class="chips chips--dialog" aria-label="Tech stack">
+              <li class="chip">DEBIAN 12</li>
+              <li class="chip">PYTHON</li>
+              <li class="chip">GITHUB ACTIONS</li>
+            </ul>
+          </div>
+          <div class="project-dialog__links">
+            <a class="project-dialog__link" href="https://zenvx.in" target="_blank" rel="noopener">
+              <span>SITE</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="project-dialog__link project-dialog__link--secondary" href="https://github.com/cursed-goblin/zenvx-os" target="_blank" rel="noopener">
+              <span>SOURCE REPO</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </dialog>
+
+      <!-- VENTURES SECTION -->
+      <div class="section-divider" aria-hidden="true"></div>
+      <section class="ventures" id="ventures" aria-labelledby="ventures-title">
+        <header class="ventures-head">
+          <h2 class="ventures-title" id="ventures-title">VENTURES</h2>
+          <span class="ventures-rule" aria-hidden="true"></span>
+        </header>
+
+        <div class="ventures-grid">
+          <article class="venture-card">
+            <div class="venture-card__tilt">
+              <a class="venture-card__link" href="https://zenvx.in" target="_blank" rel="noopener" data-cursor="VIEW" aria-label="Visit ZenvX AI Studio website">
+                <div class="venture-card__content">
+                  <div class="venture-card__top">
+                    <span class="venture-card__number">01</span>
+                    <span class="venture-card__role">FOUNDER &amp; CTO</span>
+                  </div>
+                  <h3 class="venture-card__name">ZENVX AI STUDIO</h3>
+                  <p class="venture-card__desc">
+                    Independent AI R&amp;D studio building ZenvX OS, a privacy-first, local-AI Debian operating system (v1.0.0 released), with an AI assistant and autonomous agents planned.
+                  </p>
+                  <div class="venture-card__footer">
+                    <span class="venture-card__url">zenvx.in</span>
+                    <span class="venture-card__arrow" aria-hidden="true" data-magnet>&rarr;</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </article>
+
+          <!-- Publish the BERC role only after brahmandeducational.in lists me on its Team page. -->
+          <article class="venture-card">
+            <div class="venture-card__tilt">
+              <a class="venture-card__link" href="https://brahmandeducational.in" target="_blank" rel="noopener" data-cursor="VIEW" aria-label="Visit Brahmand Educational Research Council website">
+                <div class="venture-card__content">
+                  <div class="venture-card__top">
+                    <span class="venture-card__number">02</span>
+                    <span class="venture-card__role">CO-FOUNDER &amp; TECHNICAL HEAD (CTO)</span>
+                  </div>
+                  <h3 class="venture-card__name">BRAHMAND EDUCATIONAL RESEARCH COUNCIL (BERC)</h3>
+                  <p class="venture-card__location">Thrissur, Kerala</p>
+                  <p class="venture-card__desc">
+                    Independent educational research council studying student potential with data and skill-oriented education from KG to higher education. Part of the team behind its <span class="venture-card__survey-text"><a class="venture-card__inline-link" href="https://brahmandeducational.in/assets/rethinking-higher-secondary-education-kerala.pdf" target="_blank" rel="noopener" onclick="event.stopPropagation()">2025 survey report on higher secondary education in Kerala (PDF)</a></span>.
+                  </p>
+                  <div class="venture-card__footer">
+                    <span class="venture-card__url">brahmandeducational.in</span>
+                    <span class="venture-card__arrow" aria-hidden="true" data-magnet>&rarr;</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"></div>
+      <section class="scene skills-scene" id="skills-process" aria-labelledby="skills-title">
+        <div class="skills-layout">
+          <div class="skills-panel">
+            <h2 class="scene-title" id="skills-title">EDUCATION &amp; SKILLS</h2>
+
+            <div class="education">
+              <p class="scene-label">EDUCATION</p>
+              <div class="education-list">
+                <article class="education-item">
+                  <div class="education-main">
+                    <h3 class="education-degree">B.Tech, Computer Science and Engineering (AI &amp; ML)</h3>
+                    <p class="education-school">College of Engineering Chengannur</p>
+                  </div>
+                  <p class="education-years">2026 &ndash; 2030</p>
+                </article>
+                <span class="education-rule" aria-hidden="true"></span>
+                <article class="education-item">
+                  <div class="education-main">
+                    <h3 class="education-degree">Higher Secondary (Class 12)</h3>
+                    <p class="education-school">GHSS Kodakara</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="skills">
+              <p class="scene-label">SKILLS</p>
+              <!-- [TODO: remove any I haven't really used; add React, HTML/CSS, etc. if true] -->
+              <ul class="chips" aria-label="Skills">
+                <li class="chip">JAVASCRIPT</li>
+                <li class="chip">FLUTTER</li>
+                <li class="chip">DART</li>
+                <li class="chip">PYTHON</li>
+                <li class="chip">SUPABASE</li>
+                <li class="chip">NEXT.JS</li>
+                <li class="chip">CLOUDFLARE</li>
+                <li class="chip">GITHUB ACTIONS</li>
+                <li class="chip">DEBIAN / LINUX</li>
+                <li class="chip">MCP SERVERS</li>
+                <li class="chip">GIT</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="process-panel">
+            <h2 class="scene-title">WORK PROCESS</h2>
+            <div class="process">
+              <div class="shape-field shape-field--process" aria-hidden="true">
+                <span class="shape-item" data-depth="0.3"><span class="shape shape--spark">✦</span></span>
+                <span class="shape-item" data-depth="0.5"><span class="shape shape--ring"></span></span>
+                <span class="shape-item" data-depth="0.75"><span class="shape shape--cross">+</span></span>
+                <span class="shape-item" data-depth="0.4"><span class="shape shape--line"></span></span>
+                <span class="shape-item" data-depth="0.9"><span class="shape shape--dot"></span></span>
+                <span class="shape-item" data-depth="0.6"><span class="shape shape--ring shape--ring-lg"></span></span>
+                <span class="shape-item" data-depth="1"><span class="shape shape--spark shape--spark-sm">✦</span></span>
+                <span class="shape-item" data-depth="0.8"><span class="shape shape--cross shape--cross-sm">+</span></span>
+              </div>
+              <span class="process-line" aria-hidden="true"><span class="process-line-fill"></span></span>
+              <ol class="process-steps">
+                <li class="process-step">
+                  <span class="process-step-number" aria-hidden="true">01</span>
+                  <span class="process-node" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+                  </span>
+                  <div class="process-step-copy">
+                    <h3>UNDERSTAND</h3>
+                    <p>I talk to users, define the core problem, and determine exactly what product needs to exist.</p>
+                  </div>
+                </li>
+                <li class="process-step">
+                  <span class="process-step-number" aria-hidden="true">02</span>
+                  <span class="process-node" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M8.5 14.5a6 6 0 1 1 7 0c-.8.8-1.4 1.6-1.4 3.5h-4c0-1.9-.6-2.7-1.6-3.5Z" /></svg>
+                  </span>
+                  <div class="process-step-copy">
+                    <h3>PLAN</h3>
+                    <p>I map out the architecture, design key workflows, and choose the leanest, most reliable stack.</p>
+                  </div>
+                </li>
+                <li class="process-step">
+                  <span class="process-step-number" aria-hidden="true">03</span>
+                  <span class="process-node" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" /></svg>
+                  </span>
+                  <div class="process-step-copy">
+                    <h3>BUILD</h3>
+                    <p>I implement full-stack code with clean interfaces, local-first logic, and robust security by design.</p>
+                  </div>
+                </li>
+                <li class="process-step">
+                  <span class="process-step-number" aria-hidden="true">04</span>
+                  <span class="process-node" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="m21 3-7.5 18-3.6-7.2L3 10.5 21 3Z" /><path d="M9.9 13.8 21 3" /></svg>
+                  </span>
+                  <div class="process-step-copy">
+                    <h3>SHIP</h3>
+                    <p>I automate builds with CI/CD, deploy to production, and iterate rapidly based on real usage.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <aside class="quote-card" aria-label="Personal philosophy">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <blockquote class="quote">
+              <span class="quote-line">[TODO: one sentence</span>
+              <span class="quote-line">in my own words,</span>
+              <span class="quote-line">or remove this card.]</span>
+            </blockquote>
+            <svg class="quote-signature" viewBox="0 0 220 90" role="img" aria-label="Abhinav signature">
+              <text x="4" y="66" class="quote-signature-text">Abhinav</text>
+            </svg>
+            <p class="quote-footer"><span aria-hidden="true">✦</span> [TODO: personal motto]</p>
+          </aside>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"></div>
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <canvas class="dot-grid contact-dots" id="contact-dot-grid" aria-hidden="true"></canvas>
+        <div class="contact-layout">
+          <div class="contact-intro">
+            <h2 class="contact-title" id="contact-title">
+              LET&apos;S WORK<br />
+              <span class="contact-title-line">TOGETHER<span class="contact-star" aria-hidden="true">✦</span></span>
+            </h2>
+            <p class="contact-copy">
+              I&apos;m open to freelance work and internships. Tell me what you&apos;re building.
+            </p>
+            <div class="contact-cta-wrap">
+              <a class="contact-cta" href="mailto:abhi@zenvx.in" data-magnet>
+                <span>OPEN TO FREELANCE &amp; INTERNSHIPS</span>
+                <span class="contact-cta-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                </span>
+              </a>
+              <a class="contact-resume" href="assets/ABHINAV-resume.pdf" target="_blank" rel="noopener" aria-label="Download resume PDF" data-magnet>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>DOWNLOAD RESUME</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-list" aria-label="Contact details">
+            <a class="contact-row" href="mailto:abhi@zenvx.in" aria-label="Send email to abhi@zenvx.in">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3.5 7 8.5 6 8.5-6" /></svg>
+              </span>
+              <span class="contact-text">abhi@zenvx.in</span>
+            </a>
+            <a class="contact-row" href="https://zenvx.in" target="_blank" rel="noopener" aria-label="Visit zenvx.in">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.2 2.47 3.3 5.47 3.3 9s-1.1 6.53-3.3 9c-2.2-2.47-3.3-5.47-3.3-9S9.8 5.47 12 3Z" /></svg>
+              </span>
+              <span class="contact-text">zenvx.in</span>
+            </a>
+            <a class="contact-row" href="https://github.com/abhi-zyn" target="_blank" rel="noopener" aria-label="Visit main GitHub profile">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+              </span>
+              <span class="contact-text">github.com/abhi-zyn</span>
+            </a>
+            <a class="contact-row" href="https://www.linkedin.com/in/abhinav-ts-6235ab301" target="_blank" rel="noopener" aria-label="Visit LinkedIn profile">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.46 1.46 0 1 0 0-2.92 1.46 1.46 0 0 0 0 2.92M7.86 18.5V10.13H5.07V18.5h2.79Z" />
+                </svg>
+              </span>
+              <span class="contact-text">linkedin.com/in/abhinav-ts-6235ab301</span>
+            </a>
+            <div class="contact-row">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2.5" /></svg>
+              </span>
+              <span class="contact-text">Kerala, India</span>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contact-form" action="https://formspree.io/f/[TODO: my form ID]" method="POST" novalidate>
+              <div class="form-field">
+                <label class="form-label" for="form-name">NAME</label>
+                <input class="form-input" type="text" id="form-name" name="name" required placeholder="Your name" autocomplete="name" />
+                <span class="form-error" id="name-error" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="form-email">EMAIL</label>
+                <input class="form-input" type="email" id="form-email" name="email" required placeholder="you@example.com" autocomplete="email" />
+                <span class="form-error" id="email-error" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="form-message">MESSAGE</label>
+                <textarea class="form-input form-textarea" id="form-message" name="message" required rows="4" placeholder="Tell me what you're building..."></textarea>
+                <span class="form-error" id="message-error" aria-live="polite"></span>
+              </div>
+              <button class="form-submit" type="submit" data-magnet>
+                <span>SEND MESSAGE</span>
+                <span class="form-submit__arrow" aria-hidden="true">&rarr;</span>
+              </button>
+              <p class="form-status" id="form-status" aria-live="polite" role="status"></p>
+            </form>
+          </div>
+        </div>
+
+        <div class="contact-visual-wrap">
+          <div class="contact-visual">
+            <div class="laptop-stage">
+              <div class="laptop" role="img" aria-label="Laptop mockup showing WE BUILD FULL-STACK PRODUCTS">
+                <div class="laptop__lid">
+                  <div class="laptop__screen">
+                    <div class="laptop__page" aria-hidden="true">
+                      <div class="laptop__page-bar">
+                        <span></span><span></span><span></span><em>ABHINAV</em>
+                      </div>
+                      <div class="laptop__page-main">
+                        <span class="laptop__shape"></span>
+                        <p>WE BUILD<br />FULL-STACK<br />PRODUCTS</p>
+                        <span class="laptop__page-line"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="laptop__base" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="marquee" aria-label="Let's work together. Open to freelance and internships.">
+          <div class="marquee__track" aria-hidden="true">
+            <div class="marquee__group">
+              <span>LET&apos;S WORK TOGETHER</span><span class="marquee__star">✦</span>
+              <span>OPEN TO FREELANCE &amp; INTERNSHIPS</span><span class="marquee__star">✦</span>
+            </div>
+            <div class="marquee__group">
+              <span>LET&apos;S WORK TOGETHER</span><span class="marquee__star">✦</span>
+              <span>OPEN TO FREELANCE &amp; INTERNSHIPS</span><span class="marquee__star">✦</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
