@@ -1,0 +1,337 @@
+- generic [active] [ref=f3e1]:
+  - status "Loading portfolio" [ref=f3e2]:
+    - generic [aria-hidden] [ref=f3e3]:
+      - generic [ref=f3e4]: "6"
+      - generic [ref=f3e5]: "%"
+  - generic: VIEW
+  - banner [ref=f3e8]:
+    - link "Abhinav T S home" [ref=f3e9] [cursor=pointer]:
+      - /url: "#hero"
+      - generic [ref=f3e10]: FULL-STACK DEVELOPER
+      - generic [ref=f3e11]: CO-FOUNDER
+    - navigation "Primary navigation" [ref=f3e12]:
+      - link "Work" [ref=f3e13] [cursor=pointer]:
+        - /url: "#projects"
+      - link "Ventures" [ref=f3e14] [cursor=pointer]:
+        - /url: "#ventures"
+      - link "About" [ref=f3e15] [cursor=pointer]:
+        - /url: "#skills-process"
+      - link "Contact" [ref=f3e16] [cursor=pointer]:
+        - /url: "#contact"
+    - paragraph [ref=f3e17]:
+      - generic [aria-hidden] [ref=f3e18]: ✦
+      - generic [ref=f3e19]: OPEN TO FREELANCE & INTERNSHIPS
+  - main [ref=f3e20]:
+    - region [ref=f3e21]:
+      - generic [aria-hidden]:
+        - generic: ✦
+        - generic: +
+        - generic: ✦
+        - generic: +
+      - heading "Portfolio" [level=1] [ref=f3e22]:
+        - generic [aria-hidden] [ref=f3e23]: P
+        - generic [aria-hidden] [ref=f3e24]: O
+        - generic [aria-hidden] [ref=f3e25]: R
+        - generic [aria-hidden] [ref=f3e26]: T
+        - generic [aria-hidden] [ref=f3e27]: F
+        - generic [aria-hidden] [ref=f3e28]: O
+        - generic [aria-hidden] [ref=f3e29]: L
+        - generic [aria-hidden] [ref=f3e30]: I
+        - generic [aria-hidden] [ref=f3e31]: O
+      - generic [ref=f3e33]:
+        - paragraph [ref=f3e34]: Hello, I'm
+        - paragraph [ref=f3e35]:
+          - generic [ref=f3e36]: ABHINAV
+          - generic [ref=f3e38]: T S
+        - paragraph [ref=f3e40]: FULL-STACK DEVELOPER & CO-FOUNDER
+        - paragraph [ref=f3e41]: B.Tech CSE (AI & ML) student at College of Engineering Chengannur. Full-stack developer, founder of ZenvX and co-founder of Brahmand Educational.
+        - generic [ref=f3e42]:
+          - paragraph [ref=f3e43]:
+            - generic [ref=f3e47]: OPEN TO FREELANCE & INTERNSHIPS
+          - paragraph [ref=f3e48]:
+            - generic [ref=f3e52]: KERALA, INDIA
+        - link "Download resume PDF" [ref=f3e54] [cursor=pointer]:
+          - /url: assets/ABHINAV-resume.pdf
+          - generic [ref=f3e57]: DOWNLOAD RESUME
+      - paragraph [ref=f3e58]:
+        - generic [aria-hidden] [ref=f3e59]: ✦
+        - generic [ref=f3e60]: Building products, from idea to launch.
+      - complementary "Key highlights" [ref=f3e61]:
+        - generic [ref=f3e62]:
+          - paragraph [ref=f3e63]: "0"
+          - paragraph [ref=f3e64]: CO-FOUNDED VENTURES
+        - generic [ref=f3e65]:
+          - paragraph [ref=f3e66]: 0+
+          - paragraph [ref=f3e67]: PUBLIC REPOS
+        - generic [ref=f3e68]:
+          - paragraph [ref=f3e69]: CSE
+          - paragraph [ref=f3e70]: AI & ML, B.TECH
+    - region [ref=f3e72]:
+      - generic [ref=f3e73]:
+        - heading "SELECTED PROJECTS" [level=2] [ref=f3e74]
+        - link "View all projects on GitHub" [ref=f3e76] [cursor=pointer]:
+          - /url: https://github.com/abhi-zyn
+          - generic [ref=f3e77]: VIEW ALL PROJECTS
+          - generic [aria-hidden] [ref=f3e78]: →
+      - generic [ref=f3e79]:
+        - article [ref=f3e80]:
+          - button "View PopChats, chat web app details" [ref=f3e83] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e84]:
+              - generic [ref=f3e88]:
+                - generic [ref=f3e89]: MESSAGING / WEB APP
+                - paragraph [ref=f3e90]: POPCHATS
+                - paragraph [ref=f3e91]: CONNECT
+                - generic [ref=f3e92]: SIGN IN • PROFILES • THEMES
+              - generic [ref=f3e106]:
+                - generic [ref=f3e107]: POPCHATS
+                - generic [ref=f3e108]:
+                  - generic [ref=f3e109]: ROOMS
+                  - generic [ref=f3e110]: FRIENDS
+                  - generic [ref=f3e111]: THEMES
+                - generic [ref=f3e112]: SIGN IN
+            - generic [ref=f3e113]:
+              - generic [ref=f3e114]: "01"
+              - generic [ref=f3e115]:
+                - heading "POPCHATS" [level=3] [ref=f3e116]
+                - paragraph [ref=f3e117]: CHAT WEB APP
+              - generic [aria-hidden] [ref=f3e118]: →
+        - article [ref=f3e119]:
+          - button "View Nyvox, private messenger details" [ref=f3e122] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e123]:
+              - generic [ref=f3e127]:
+                - generic [ref=f3e128]: X25519 / BIP-39 / FLUTTER
+                - paragraph [ref=f3e129]: NYVOX
+                - paragraph [ref=f3e130]: PRIVATE
+                - generic [ref=f3e131]: NO PHONE • NO EMAIL • END-TO-END
+              - generic [ref=f3e141]:
+                - generic [ref=f3e142]: NYVOX
+                - generic [ref=f3e143]:
+                  - generic [ref=f3e144]: SECURITY
+                  - generic [ref=f3e145]: KEYPAIR
+                  - generic [ref=f3e146]: ABOUT
+                - generic [ref=f3e147]: DOWNLOAD
+            - generic [ref=f3e148]:
+              - generic [ref=f3e149]: "02"
+              - generic [ref=f3e150]:
+                - heading "NYVOX" [level=3] [ref=f3e151]
+                - paragraph [ref=f3e152]: PRIVATE MESSENGER
+              - generic [aria-hidden] [ref=f3e153]: →
+        - article [ref=f3e154]:
+          - button "View CUSAT PYQs, question-paper library details" [ref=f3e157] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e158]:
+              - generic [ref=f3e162]:
+                - generic [ref=f3e163]: ACADEMIC / PAPERS
+                - paragraph [ref=f3e164]: CUSAT
+                - paragraph [ref=f3e165]: PYQS
+                - generic [ref=f3e166]: PREVIOUS YEAR QUESTIONS
+              - generic [ref=f3e181]:
+                - generic [ref=f3e182]: CUSAT PYQS
+                - generic [ref=f3e183]:
+                  - generic [ref=f3e184]: BRANCHES
+                  - generic [ref=f3e185]: SCHEMES
+                  - generic [ref=f3e186]: YEARS
+                - generic [ref=f3e187]: BROWSE
+            - generic [ref=f3e188]:
+              - generic [ref=f3e189]: "03"
+              - generic [ref=f3e190]:
+                - heading "CUSAT PYQs" [level=3] [ref=f3e191]
+                - paragraph [ref=f3e192]: QUESTION-PAPER LIBRARY
+              - generic [aria-hidden] [ref=f3e193]: →
+        - article [ref=f3e194]:
+          - button "View ZenvX OS, AI-native operating system details" [ref=f3e197] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e198]:
+              - generic [ref=f3e201]:
+                - generic [ref=f3e202]:
+                  - generic [ref=f3e203]: DEBIAN 12 / LIVE ISO / RAM AI
+                  - paragraph [ref=f3e204]: ZENVX
+                  - paragraph [ref=f3e205]: OS v1.0.0
+                  - generic [ref=f3e206]: HYBRID BIOS/UEFI • SHA256 VERIFIED
+                - img [aria-hidden] [ref=f3e208]:
+                  - generic [ref=f3e214]: zenvx@live-iso:~
+                  - generic [ref=f3e215]: "> zenvx-agent --local-only"
+                  - generic [ref=f3e216]: "[+] Loading weights to RAM..."
+                  - generic [ref=f3e217]: "[+] Air-gapped privacy mode: ACTIVE"
+                  - generic [ref=f3e218]: "SHA256: e3b0c44298fc1c149afbf4c8..."
+                  - generic [ref=f3e220]: v1.0.0 RELEASE
+              - generic [ref=f3e221]:
+                - generic [ref=f3e222]: ZENVX OS
+                - generic [ref=f3e223]:
+                  - generic [ref=f3e224]: DEBIAN 12
+                  - generic [ref=f3e225]: LIVE ISO
+                  - generic [ref=f3e226]: ACTIONS
+                - generic [ref=f3e227]: GET v1.0
+            - generic [ref=f3e228]:
+              - generic [ref=f3e229]: "04"
+              - generic [ref=f3e230]:
+                - heading "ZENVX OS" [level=3] [ref=f3e231]
+                - paragraph [ref=f3e232]: AI-NATIVE OPERATING SYSTEM
+              - generic [aria-hidden] [ref=f3e233]: →
+      - generic [ref=f3e234]:
+        - generic [ref=f3e235]: ALSO BUILT
+        - link "StudyForge Study workspace with planner, notes, PDF reader and an AI tutor (Supabase, Google sign-in)." [ref=f3e237] [cursor=pointer]:
+          - /url: https://studyforge.zenvx.in
+          - generic [ref=f3e238]: StudyForge
+          - generic [ref=f3e239]: Study workspace with planner, notes, PDF reader and an AI tutor (Supabase, Google sign-in).
+          - generic [aria-hidden] [ref=f3e240]: →
+    - region [ref=f3e242]:
+      - heading "VENTURES" [level=2] [ref=f3e244]
+      - generic [ref=f3e246]:
+        - article [ref=f3e247]:
+          - link "Visit ZenvX AI Studio website" [ref=f3e249] [cursor=pointer]:
+            - /url: https://zenvx.in
+            - generic [ref=f3e250]:
+              - generic [ref=f3e251]:
+                - generic [ref=f3e252]: "01"
+                - generic [ref=f3e253]: FOUNDER & CTO
+              - heading "ZENVX AI STUDIO" [level=3] [ref=f3e254]
+              - paragraph [ref=f3e255]: Independent AI R&D studio building ZenvX OS, a privacy-first, local-AI Debian operating system (v1.0.0 released), with an AI assistant and autonomous agents planned.
+              - generic [ref=f3e256]:
+                - generic [ref=f3e257]: zenvx.in
+                - generic [aria-hidden] [ref=f3e258]: →
+        - article [ref=f3e259]:
+          - generic [ref=f3e260]:
+            - link "Visit Brahmand Educational Research Council website" [ref=f3e261] [cursor=pointer]:
+              - /url: https://brahmandeducational.in
+              - generic [ref=f3e262]:
+                - generic [ref=f3e263]:
+                  - generic [ref=f3e264]: "02"
+                  - generic [ref=f3e265]: CO-FOUNDER & TECHNICAL HEAD (CTO)
+                - heading "BRAHMAND EDUCATIONAL RESEARCH COUNCIL (BERC)" [level=3] [ref=f3e266]
+                - paragraph [ref=f3e267]: Thrissur, Kerala
+                - paragraph [ref=f3e268]: Independent educational research council studying student potential with data and skill-oriented education from KG to higher education. Part of the team behind its 2025 survey report on higher secondary education in Kerala.
+                - generic [ref=f3e269]:
+                  - generic [ref=f3e270]: brahmandeducational.in
+                  - generic [aria-hidden] [ref=f3e271]: →
+            - link "READ 2025 SURVEY REPORT" [ref=f3e272] [cursor=pointer]:
+              - /url: https://brahmandeducational.in/assets/rethinking-higher-secondary-education-kerala.pdf
+              - generic [aria-hidden] [ref=f3e274]: →
+    - region [ref=f3e277]:
+      - generic [ref=f3e278]:
+        - generic [ref=f3e279]:
+          - heading "EDUCATION & SKILLS" [level=2] [ref=f3e280]
+          - generic [ref=f3e281]:
+            - paragraph [ref=f3e282]: EDUCATION
+            - generic [ref=f3e283]:
+              - article [ref=f3e284]:
+                - generic [ref=f3e285]:
+                  - heading "B.Tech, Computer Science and Engineering (AI & ML)" [level=3] [ref=f3e286]
+                  - paragraph [ref=f3e287]: College of Engineering Chengannur
+                - paragraph [ref=f3e288]: 2026 – 2030
+              - article [ref=f3e289]:
+                - generic [ref=f3e290]:
+                  - heading "Higher Secondary (Class 12)" [level=3] [ref=f3e291]
+                  - paragraph [ref=f3e292]: GHSS Kodakara
+          - generic [ref=f3e293]:
+            - paragraph [ref=f3e294]: SKILLS
+            - list "Skills" [ref=f3e295]:
+              - listitem [ref=f3e296]: JAVASCRIPT
+              - listitem [ref=f3e297]: FLUTTER
+              - listitem [ref=f3e298]: DART
+              - listitem [ref=f3e299]: PYTHON
+              - listitem [ref=f3e300]: SUPABASE
+              - listitem [ref=f3e301]: NEXT.JS
+              - listitem [ref=f3e302]: CLOUDFLARE
+              - listitem [ref=f3e303]: GITHUB ACTIONS
+              - listitem [ref=f3e304]: DEBIAN / LINUX
+              - listitem [ref=f3e305]: MCP SERVERS
+              - listitem [ref=f3e306]: GIT
+        - generic [ref=f3e307]:
+          - heading "WORK PROCESS" [level=2] [ref=f3e308]
+          - generic [ref=f3e309]:
+            - generic [aria-hidden]:
+              - generic: ✦
+              - generic: +
+              - generic: ✦
+              - generic: +
+            - list [ref=f3e311]:
+              - listitem [ref=f3e312]:
+                - generic [aria-hidden] [ref=f3e313]: "01"
+                - generic [ref=f3e318]:
+                  - heading "UNDERSTAND" [level=3] [ref=f3e319]
+                  - paragraph [ref=f3e320]: I talk to users, define the core problem, and determine exactly what product needs to exist.
+              - listitem [ref=f3e321]:
+                - generic [aria-hidden] [ref=f3e322]: "02"
+                - generic [ref=f3e326]:
+                  - heading "PLAN" [level=3] [ref=f3e327]
+                  - paragraph [ref=f3e328]: I map out the architecture, design key workflows, and choose the leanest, most reliable stack.
+              - listitem [ref=f3e329]:
+                - generic [aria-hidden] [ref=f3e330]: "03"
+                - generic [ref=f3e334]:
+                  - heading "BUILD" [level=3] [ref=f3e335]
+                  - paragraph [ref=f3e336]: I implement full-stack code with clean interfaces, local-first logic, and robust security by design.
+              - listitem [ref=f3e337]:
+                - generic [aria-hidden] [ref=f3e338]: "04"
+                - generic [ref=f3e343]:
+                  - heading "SHIP" [level=3] [ref=f3e344]
+                  - paragraph [ref=f3e345]: I automate builds with CI/CD, deploy to production, and iterate rapidly based on real usage.
+        - complementary "Personal philosophy" [ref=f3e346]:
+          - generic [aria-hidden] [ref=f3e347]: “
+          - blockquote [ref=f3e348]:
+            - generic [ref=f3e349]: Useful ideas deserve
+            - generic [ref=f3e350]: a clear path to
+            - generic [ref=f3e351]: being shipped.
+          - img "Abhinav signature" [ref=f3e352]:
+            - generic [ref=f3e353]: Abhinav
+          - paragraph [ref=f3e354]:
+            - generic [aria-hidden] [ref=f3e355]: ✦
+            - text: FROM IDEA TO LAUNCH
+    - region [ref=f3e357]:
+      - generic [ref=f3e358]:
+        - generic [ref=f3e359]:
+          - heading [level=2] [ref=f3e360]:
+            - text: LET'S WORK
+            - generic [ref=f3e361]:
+              - text: TOGETHER
+              - generic [aria-hidden] [ref=f3e362]: ✦
+          - paragraph [ref=f3e363]: I'm open to freelance work and internships. Tell me what you're building.
+          - generic [ref=f3e364]:
+            - link "OPEN TO FREELANCE & INTERNSHIPS" [ref=f3e365] [cursor=pointer]:
+              - /url: mailto:abhi@zenvx.in
+            - link "Download resume PDF" [ref=f3e370] [cursor=pointer]:
+              - /url: assets/ABHINAV-resume.pdf
+              - generic [ref=f3e373]: DOWNLOAD RESUME
+        - generic "Contact details" [ref=f3e374]:
+          - link "Send email to abhi@zenvx.in" [ref=f3e375] [cursor=pointer]:
+            - /url: mailto:abhi@zenvx.in
+            - generic [ref=f3e380]: abhi@zenvx.in
+          - link "Visit zenvx.in" [ref=f3e381] [cursor=pointer]:
+            - /url: https://zenvx.in
+            - generic [ref=f3e386]: zenvx.in
+          - link "Visit main GitHub profile" [ref=f3e387] [cursor=pointer]:
+            - /url: https://github.com/abhi-zyn
+            - generic [ref=f3e391]: github.com/abhi-zyn
+          - link "Visit LinkedIn profile" [ref=f3e392] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/abhinav-ts-6235ab301
+            - generic [ref=f3e396]: linkedin.com/in/abhinav-ts-6235ab301
+          - generic [ref=f3e397]: Kerala, India
+        - generic [ref=f3e404]:
+          - generic [ref=f3e405]:
+            - generic [ref=f3e406]: NAME
+            - textbox "NAME" [ref=f3e407]:
+              - /placeholder: Your name
+          - generic [ref=f3e409]:
+            - generic [ref=f3e410]: EMAIL
+            - textbox "EMAIL" [ref=f3e411]:
+              - /placeholder: you@example.com
+          - generic [ref=f3e413]:
+            - generic [ref=f3e414]: MESSAGE
+            - textbox "MESSAGE" [ref=f3e415]:
+              - /placeholder: Tell me what you're building...
+          - button "SEND MESSAGE" [ref=f3e417] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e419]: →
+      - img "Laptop mockup showing WE BUILD FULL-STACK PRODUCTS" [ref=f3e423]:
+        - generic [aria-hidden] [ref=f3e426]:
+          - emphasis [ref=f3e431]: ABHINAV
+          - paragraph [ref=f3e434]: WE BUILDFULL-STACKPRODUCTS
+      - generic "Let's work together. Open to freelance and internships." [ref=f3e439]:
+        - generic [aria-hidden] [ref=f3e440]:
+          - generic [ref=f3e441]:
+            - generic [ref=f3e442]: LET'S WORK TOGETHER
+            - generic [ref=f3e443]: ✦
+            - generic [ref=f3e444]: OPEN TO FREELANCE & INTERNSHIPS
+            - generic [ref=f3e445]: ✦
+          - generic [ref=f3e446]:
+            - generic [ref=f3e447]: LET'S WORK TOGETHER
+            - generic [ref=f3e448]: ✦
+            - generic [ref=f3e449]: OPEN TO FREELANCE & INTERNSHIPS
+            - generic [ref=f3e450]: ✦

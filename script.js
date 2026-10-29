@@ -302,7 +302,12 @@
     window.gsap.set(secondaryCopy, { opacity: 0, y: 22 });
     window.gsap.set(statement, { opacity: 0, x: 20 });
     window.gsap.set(stats, { opacity: 0, y: 22 });
-    statValues.forEach((element) => (element.textContent = "0"));
+    statValues.forEach((element) => renderStatValue(element, 0));
+  }
+
+  function renderStatValue(element, value) {
+    const suffix = element.dataset.statSuffix || "";
+    element.textContent = `${value}${suffix}`;
   }
 
   function setFinalHeroState() {
@@ -324,7 +329,7 @@
       element.style.opacity = "1";
       element.style.removeProperty("transform");
     });
-    statValues.forEach((element) => (element.textContent = element.dataset.statValue || "0"));
+    statValues.forEach((element) => renderStatValue(element, element.dataset.statValue || "0"));
   }
 
   function initScrollScene() {
@@ -381,7 +386,7 @@
           snap: { value: 1 },
           ease: "power2.out",
           onUpdate: () => {
-            element.textContent = String(state.value);
+            renderStatValue(element, state.value);
           },
         },
         1.24 + index * 0.1,
@@ -1234,7 +1239,8 @@
     const cards = document.querySelectorAll(".project-card");
 
     cards.forEach((card) => {
-      const dialog = card.querySelector(".project-detail");
+      const dialogId = card.querySelector(".project-card__link")?.getAttribute("aria-controls");
+      const dialog = dialogId ? document.getElementById(dialogId) : null;
       const link = card.querySelector(".project-card__link");
       if (!dialog || !link) return;
 
@@ -1243,7 +1249,7 @@
         dialog.showModal();
       });
 
-      const closeBtn = dialog.querySelector(".project-detail__close");
+      const closeBtn = dialog.querySelector("[data-close-dialog]");
       if (closeBtn) {
         closeBtn.addEventListener("click", () => dialog.close());
       }
@@ -1259,11 +1265,11 @@
     const form = document.querySelector("#contact-form");
     if (!form) return;
 
-    const fields = form.querySelectorAll(".contact-form__input");
-    const success = form.querySelector(".contact-form__success");
+    const fields = [...form.querySelectorAll(".form-input")];
+    const status = form.querySelector(".form-status");
 
     function validate(input) {
-      const error = input.parentElement.querySelector(".contact-form__error");
+      const error = input.closest(".form-field")?.querySelector(".form-error");
       let msg = "";
 
       if (!input.value.trim()) {
@@ -1274,6 +1280,7 @@
 
       if (error) error.textContent = msg;
       input.classList.toggle("is-invalid", !!msg);
+      input.setAttribute("aria-invalid", String(Boolean(msg)));
       return !msg;
     }
 
@@ -1284,46 +1291,25 @@
       });
     });
 
-    form.addEventListener("submit", async (e) => {
+    form.addEventListener("submit", (e) => {
       e.preventDefault();
 
       let valid = true;
       fields.forEach((input) => {
         if (!validate(input)) valid = false;
       });
-      if (!valid) return;
-
-      const btn = form.querySelector(".contact-form__submit");
-      const originalText = btn.querySelector("span").textContent;
-      btn.querySelector("span").textContent = "SENDING…";
-      btn.disabled = true;
-
-      try {
-        const res = await fetch(form.action, {
-          method: "POST",
-          body: new FormData(form),
-          headers: { Accept: "application/json" },
-        });
-
-        if (res.ok) {
-          form.reset();
-          if (success) success.hidden = false;
-          fields.forEach((input) => {
-            input.classList.remove("is-invalid");
-            const error = input.parentElement.querySelector(".contact-form__error");
-            if (error) error.textContent = "";
-          });
-        } else {
-          btn.querySelector("span").textContent = "ERROR — TRY AGAIN";
-        }
-      } catch {
-        btn.querySelector("span").textContent = "ERROR — TRY AGAIN";
-      } finally {
-        window.setTimeout(() => {
-          btn.querySelector("span").textContent = originalText;
-          btn.disabled = false;
-        }, 3000);
+      if (!valid) {
+        fields.find((input) => input.classList.contains("is-invalid"))?.focus();
+        if (status) status.textContent = "Please complete the highlighted fields.";
+        return;
       }
+
+      const values = Object.fromEntries(new FormData(form).entries());
+      const subject = `Portfolio inquiry from ${values.name}`;
+      const body = [`Name: ${values.name}`, `Email: ${values.email}`, "", values.message].join("\n");
+
+      if (status) status.textContent = "Opening your email app…";
+      window.location.href = `mailto:abhi@zenvx.in?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   }
 

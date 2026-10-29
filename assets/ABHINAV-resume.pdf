@@ -1,0 +1,85 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 950 >>
+stream
+BT
+/F2 22 Tf
+50 740 Td
+(ABHINAV T S) Tj
+/F1 11 Tf
+0 -18 Td
+(Full-Stack Developer & Founder | Kerala, India | abhi@zenvx.in | zenvx.in) Tj
+0 -15 Td
+(GitHub: github.com/abhi-zyn | LinkedIn: linkedin.com/in/abhinav-ts-6235ab301) Tj
+0 -25 Td
+/F2 13 Tf
+(EDUCATION) Tj
+/F1 10 Tf
+0 -15 Td
+(B.Tech in Computer Science & Engineering [AI & ML] | College of Engineering Chengannur [2026-2030]) Tj
+0 -14 Td
+(Higher Secondary [Class 12] | GHSS Kodakara [Completed 2024]) Tj
+0 -25 Td
+/F2 13 Tf
+(VENTURES & EXPERIENCE) Tj
+/F1 10 Tf
+0 -15 Td
+(Founder & CTO - ZenvX AI Studio [2024 - Present]) Tj
+0 -12 Td
+(- Built ZenvX OS, an air-gapped Debian 12 live ISO running local AI agents from RAM.) Tj
+0 -15 Td
+(Co-Founder & Technical Head - Brahmand Educational Research Council [2024 - Present]) Tj
+0 -12 Td
+(- Leading technical infrastructure and educational research platforms in Kerala.) Tj
+0 -25 Td
+/F2 13 Tf
+(FEATURED PROJECTS) Tj
+/F1 10 Tf
+0 -15 Td
+(PopChats: Full-stack real-time messaging web app with Supabase authentication and themes.) Tj
+0 -14 Td
+(Nyvox: Private messenger without phone numbers/emails, built with Flutter, BIP-39, and X25519.) Tj
+0 -14 Td
+(CUSAT PYQs: Centralized engineering question-paper repository with instant search and previews.) Tj
+0 -14 Td
+(StudyForge: AI-powered study workspace with PDF reader, planner, and AI tutor.) Tj
+0 -25 Td
+/F2 13 Tf
+(TECHNICAL SKILLS) Tj
+/F1 10 Tf
+0 -15 Td
+(Languages & Frameworks: JavaScript, TypeScript, Python, Dart, Flutter, Next.js, HTML5, CSS3) Tj
+0 -14 Td
+(Backend & Tools: Supabase, Linux/Debian, Git, GitHub Actions, Cloudflare, WebSockets) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000244 00000 n 
+0000001247 00000 n 
+0000001318 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1394
+%%EOF
