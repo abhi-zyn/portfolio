@@ -2947,6 +2947,15 @@ body.has-custom-cursor [contenteditable="true"] {
   gap: 1.25rem;
 }
 
+.form-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
 .form-field {
   display: flex;
   flex-direction: column;
@@ -3048,6 +3057,14 @@ body.has-custom-cursor [contenteditable="true"] {
 
 .form-status:empty {
   display: none;
+}
+
+.form-status.is-error {
+  color: var(--red-bright);
+}
+
+.form-status.is-success {
+  color: var(--paper);
 }
 
 /* ── Contact layout: 3 cols with form ── */

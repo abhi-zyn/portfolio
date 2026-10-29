@@ -1291,7 +1291,7 @@
       });
     });
 
-    form.addEventListener("submit", (e) => {
+    form.addEventListener("submit", async (e) => {
       e.preventDefault();
 
       let valid = true;
@@ -1300,16 +1300,68 @@
       });
       if (!valid) {
         fields.find((input) => input.classList.contains("is-invalid"))?.focus();
-        if (status) status.textContent = "Please complete the highlighted fields.";
+        if (status) {
+          status.textContent = "Please complete the highlighted fields.";
+          status.classList.add("is-error");
+        }
         return;
       }
 
       const values = Object.fromEntries(new FormData(form).entries());
-      const subject = `Portfolio inquiry from ${values.name}`;
-      const body = [`Name: ${values.name}`, `Email: ${values.email}`, "", values.message].join("\n");
+      const submit = form.querySelector(".form-submit");
+      const submitLabel = submit?.querySelector("span");
+      const originalLabel = submitLabel?.textContent;
 
-      if (status) status.textContent = "Opening your email app…";
-      window.location.href = `mailto:abhi@zenvx.in?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      if (submit) {
+        submit.disabled = true;
+        submit.setAttribute("aria-busy", "true");
+      }
+      if (submitLabel) submitLabel.textContent = "SENDING...";
+      if (status) {
+        status.textContent = "Sending your message…";
+        status.classList.remove("is-error", "is-success");
+      }
+
+      try {
+        const response = await fetch(form.action, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            name: values.name,
+            email: values.email,
+            message: values.message,
+            company: values.company,
+          }),
+        });
+        const data = await response.json().catch(() => ({}));
+
+        if (!response.ok || !data.ok) {
+          throw new Error(data.error || "Could not send your message. Please try again.");
+        }
+
+        form.reset();
+        fields.forEach((input) => {
+          input.classList.remove("is-invalid");
+          input.removeAttribute("aria-invalid");
+          const error = input.closest(".form-field")?.querySelector(".form-error");
+          if (error) error.textContent = "";
+        });
+        if (status) {
+          status.textContent = "Thanks! Your message has been sent.";
+          status.classList.add("is-success");
+        }
+      } catch (error) {
+        if (status) {
+          status.textContent = error.message || "Could not send your message. Please try again.";
+          status.classList.add("is-error");
+        }
+      } finally {
+        if (submit) {
+          submit.disabled = false;
+          submit.removeAttribute("aria-busy");
+        }
+        if (submitLabel && originalLabel) submitLabel.textContent = originalLabel;
+      }
     });
   }
 

@@ -907,7 +907,11 @@
           </div>
 
           <div class="contact-form-wrap">
-            <form class="contact-form" id="contact-form" action="mailto:abhi@zenvx.in" method="POST" novalidate>
+            <form class="contact-form" id="contact-form" action="/api/contact" method="POST" novalidate>
+              <div class="form-honeypot" aria-hidden="true">
+                <label for="form-company">Company</label>
+                <input type="text" id="form-company" name="company" tabindex="-1" autocomplete="off" />
+              </div>
               <div class="form-field">
                 <label class="form-label" for="form-name">NAME</label>
                 <input class="form-input" type="text" id="form-name" name="name" required placeholder="Your name" autocomplete="name" />
