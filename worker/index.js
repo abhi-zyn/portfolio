@@ -23,9 +23,7 @@ function isValidEmail(value) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
 }
 
-export async function onRequestPost(context) {
-  const { request, env } = context;
-
+async function handleContact(request, env) {
   let payload;
   try {
     payload = await request.json();
@@ -105,3 +103,21 @@ export async function onRequestPost(context) {
 
   return json({ ok: true });
 }
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+
+    if (url.pathname === "/api/contact") {
+      if (request.method !== "POST") {
+        return new Response("Method Not Allowed", {
+          status: 405,
+          headers: { allow: "POST" },
+        });
+      }
+      return handleContact(request, env);
+    }
+
+    return env.ASSETS.fetch(request);
+  },
+};
