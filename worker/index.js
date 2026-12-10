@@ -108,6 +108,11 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    if (url.hostname === "www.imabhi.wiki") {
+      url.hostname = "imabhi.wiki";
+      return Response.redirect(url.toString(), 301);
+    }
+
     if (url.pathname === "/api/contact") {
       if (request.method !== "POST") {
         return new Response("Method Not Allowed", {

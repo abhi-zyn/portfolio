@@ -16,6 +16,7 @@
   const hello = document.querySelector(".hero__hello");
   const nameLines = [...document.querySelectorAll(".hero__name-line > span")];
   const secondaryCopy = [
+    document.querySelector(".hero__badge"),
     document.querySelector(".hero__role"),
     document.querySelector(".hero__bio"),
     document.querySelector(".hero__worldwide"),
@@ -431,6 +432,11 @@
   }
 
   function startPreloader() {
+    if (!preloader) {
+      dismissPreloader();
+      return;
+    }
+
     const duration = reducedMotion ? 350 : 1900;
     const start = performance.now();
     let finished = false;
@@ -608,7 +614,7 @@
           drift,
           { y: 0 },
           {
-            y: driftDistances[index] ?? 0,
+            y: driftDistances[index % driftDistances.length],
             ease: "none",
             scrollTrigger: {
               trigger: card,

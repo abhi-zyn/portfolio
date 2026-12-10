@@ -346,6 +346,18 @@ h1 {
     #080809;
 }
 
+.mock--nola {
+  background:
+    radial-gradient(circle at 77% 54%, rgba(130, 12, 21, 0.3), transparent 45%),
+    #07080d;
+}
+
+.mock--bdap {
+  background:
+    radial-gradient(circle at 77% 50%, rgba(132, 11, 21, 0.28), transparent 44%),
+    #09080a;
+}
+
 .mock-nav {
   position: absolute;
   z-index: 3;
@@ -571,6 +583,13 @@ h1 {
   letter-spacing: 0.02em;
 }
 
+.project-name-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.55rem;
+}
+
 .project-name {
   color: var(--paper);
   font-family: var(--font-sans);
@@ -579,6 +598,22 @@ h1 {
   line-height: 1.1;
   letter-spacing: 0.045em;
   text-transform: uppercase;
+}
+
+.project-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.45rem;
+  border: 1px solid rgba(255, 67, 55, 0.45);
+  border-radius: 4px;
+  background: rgba(255, 67, 55, 0.1);
+  color: var(--red-bright);
+  font-size: clamp(0.42rem, 0.48vw, 0.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .project-type {
@@ -724,6 +759,30 @@ h1 {
   bottom: clamp(1.6rem, 4.3vh, 3.75rem);
   left: var(--edge);
   width: min(30rem, 31vw);
+}
+
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.7rem;
+  padding: 0.34rem 0.72rem;
+  border: 1px solid rgba(255, 67, 55, 0.45);
+  border-radius: 999px;
+  background: rgba(255, 67, 55, 0.08);
+  color: var(--paper);
+  font-size: clamp(0.5rem, 0.58vw, 0.62rem);
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  line-height: 1.1;
+  white-space: nowrap;
+  transition: border-color 0.3s ease, background 0.3s ease, translate 0.3s ease;
+}
+
+.hero__badge:hover {
+  border-color: var(--red-bright);
+  background: rgba(255, 67, 55, 0.16);
+  translate: 0 -2px;
 }
 
 .hero__hello {
@@ -908,6 +967,15 @@ h1 {
     bottom: 1.5rem;
     left: 1.25rem;
     width: min(48vw, 16rem);
+  }
+
+  .hero__badge {
+    margin-bottom: 0.45rem;
+    padding: 0.26rem 0.52rem;
+    font-size: 0.42rem;
+    letter-spacing: 0.07em;
+    max-width: 100%;
+    white-space: normal;
   }
 
   .hero__hello {
@@ -2793,11 +2861,17 @@ body.has-custom-cursor [contenteditable="true"] {
   letter-spacing: 0.08em;
 }
 
+.venture-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.4rem;
+  margin-top: 0.85rem;
+}
+
 .venture-card__report-link {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  margin-top: 0.85rem;
   color: var(--red-bright);
   font-size: 0.56rem;
   font-weight: 700;
